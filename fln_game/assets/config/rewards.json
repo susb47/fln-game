@@ -1,0 +1,542 @@
+{
+ "_help": "Rewards. Shells (ঝিনুক) are earned by playing and spent on nothing yet (an outfit shop can use them). Every level a child passes for the first time gives the next sticker they don't have, page by page. Replace the emoji with illustrated stickers later: add \"image\": \"assets/stickers/<id>.png\" to a sticker.",
+ "shells": {
+  "first_pass_per_correct": 2,
+  "first_pass_per_star": 1,
+  "new_best_per_correct": 1,
+  "replay": 1,
+  "fail_per_two_correct": 1
+ },
+ "pages": [
+  {
+   "id": "animals",
+   "title": "বাংলাদেশের প্রাণী",
+   "stickers": [
+    {
+     "id": "animals_01",
+     "emoji": "🐅",
+     "name": "বাঘ"
+    },
+    {
+     "id": "animals_02",
+     "emoji": "🐘",
+     "name": "হাতি"
+    },
+    {
+     "id": "animals_03",
+     "emoji": "🦌",
+     "name": "হরিণ"
+    },
+    {
+     "id": "animals_04",
+     "emoji": "🐄",
+     "name": "গরু"
+    },
+    {
+     "id": "animals_05",
+     "emoji": "🐐",
+     "name": "ছাগল"
+    },
+    {
+     "id": "animals_06",
+     "emoji": "🐃",
+     "name": "মহিষ"
+    },
+    {
+     "id": "animals_07",
+     "emoji": "🐎",
+     "name": "ঘোড়া"
+    },
+    {
+     "id": "animals_08",
+     "emoji": "🐒",
+     "name": "বানর"
+    },
+    {
+     "id": "animals_09",
+     "emoji": "🐈",
+     "name": "বিড়াল"
+    },
+    {
+     "id": "animals_10",
+     "emoji": "🐕",
+     "name": "কুকুর"
+    },
+    {
+     "id": "animals_11",
+     "emoji": "🐇",
+     "name": "খরগোশ"
+    },
+    {
+     "id": "animals_12",
+     "emoji": "🐿️",
+     "name": "কাঠবিড়ালি"
+    },
+    {
+     "id": "animals_13",
+     "emoji": "🐊",
+     "name": "কুমির"
+    },
+    {
+     "id": "animals_14",
+     "emoji": "🐢",
+     "name": "কচ্ছপ"
+    },
+    {
+     "id": "animals_15",
+     "emoji": "🐍",
+     "name": "সাপ"
+    },
+    {
+     "id": "animals_16",
+     "emoji": "🐸",
+     "name": "ব্যাঙ"
+    },
+    {
+     "id": "animals_17",
+     "emoji": "🐑",
+     "name": "ভেড়া"
+    },
+    {
+     "id": "animals_18",
+     "emoji": "🦊",
+     "name": "শিয়াল"
+    },
+    {
+     "id": "animals_19",
+     "emoji": "🐻",
+     "name": "ভালুক"
+    },
+    {
+     "id": "animals_20",
+     "emoji": "🐝",
+     "name": "মৌমাছি"
+    }
+   ]
+  },
+  {
+   "id": "birds_fish",
+   "title": "পাখি, মাছ আর পোকা",
+   "stickers": [
+    {
+     "id": "birds_fish_01",
+     "emoji": "🐦",
+     "name": "দোয়েল"
+    },
+    {
+     "id": "birds_fish_02",
+     "emoji": "🦜",
+     "name": "টিয়া"
+    },
+    {
+     "id": "birds_fish_03",
+     "emoji": "🐓",
+     "name": "মোরগ"
+    },
+    {
+     "id": "birds_fish_04",
+     "emoji": "🦆",
+     "name": "হাঁস"
+    },
+    {
+     "id": "birds_fish_05",
+     "emoji": "🦉",
+     "name": "পেঁচা"
+    },
+    {
+     "id": "birds_fish_06",
+     "emoji": "🦚",
+     "name": "ময়ূর"
+    },
+    {
+     "id": "birds_fish_07",
+     "emoji": "🦢",
+     "name": "রাজহাঁস"
+    },
+    {
+     "id": "birds_fish_08",
+     "emoji": "🕊️",
+     "name": "কবুতর"
+    },
+    {
+     "id": "birds_fish_09",
+     "emoji": "🦅",
+     "name": "ঈগল"
+    },
+    {
+     "id": "birds_fish_10",
+     "emoji": "🐟",
+     "name": "ইলিশ"
+    },
+    {
+     "id": "birds_fish_11",
+     "emoji": "🦐",
+     "name": "চিংড়ি"
+    },
+    {
+     "id": "birds_fish_12",
+     "emoji": "🦀",
+     "name": "কাঁকড়া"
+    },
+    {
+     "id": "birds_fish_13",
+     "emoji": "🐬",
+     "name": "শুশুক"
+    },
+    {
+     "id": "birds_fish_14",
+     "emoji": "🐳",
+     "name": "তিমি"
+    },
+    {
+     "id": "birds_fish_15",
+     "emoji": "🐙",
+     "name": "অক্টোপাস"
+    },
+    {
+     "id": "birds_fish_16",
+     "emoji": "🐚",
+     "name": "ঝিনুক"
+    },
+    {
+     "id": "birds_fish_17",
+     "emoji": "🦋",
+     "name": "প্রজাপতি"
+    },
+    {
+     "id": "birds_fish_18",
+     "emoji": "🦗",
+     "name": "ঝিঁঝিঁ পোকা"
+    },
+    {
+     "id": "birds_fish_19",
+     "emoji": "🐌",
+     "name": "শামুক"
+    },
+    {
+     "id": "birds_fish_20",
+     "emoji": "🐞",
+     "name": "লেডিবাগ"
+    }
+   ]
+  },
+  {
+   "id": "food",
+   "title": "ফল আর খাবার",
+   "stickers": [
+    {
+     "id": "food_01",
+     "emoji": "🥭",
+     "name": "আম"
+    },
+    {
+     "id": "food_02",
+     "emoji": "🍌",
+     "name": "কলা"
+    },
+    {
+     "id": "food_03",
+     "emoji": "🍍",
+     "name": "আনারস"
+    },
+    {
+     "id": "food_04",
+     "emoji": "🥥",
+     "name": "নারকেল"
+    },
+    {
+     "id": "food_05",
+     "emoji": "🍉",
+     "name": "তরমুজ"
+    },
+    {
+     "id": "food_06",
+     "emoji": "🍎",
+     "name": "আপেল"
+    },
+    {
+     "id": "food_07",
+     "emoji": "🍊",
+     "name": "কমলা"
+    },
+    {
+     "id": "food_08",
+     "emoji": "🍇",
+     "name": "আঙুর"
+    },
+    {
+     "id": "food_09",
+     "emoji": "🍈",
+     "name": "বাঙ্গি"
+    },
+    {
+     "id": "food_10",
+     "emoji": "🍋",
+     "name": "লেবু"
+    },
+    {
+     "id": "food_11",
+     "emoji": "🍓",
+     "name": "স্ট্রবেরি"
+    },
+    {
+     "id": "food_12",
+     "emoji": "🍚",
+     "name": "ভাত"
+    },
+    {
+     "id": "food_13",
+     "emoji": "🫓",
+     "name": "রুটি"
+    },
+    {
+     "id": "food_14",
+     "emoji": "🥚",
+     "name": "ডিম"
+    },
+    {
+     "id": "food_15",
+     "emoji": "🥛",
+     "name": "দুধ"
+    },
+    {
+     "id": "food_16",
+     "emoji": "🍠",
+     "name": "মিষ্টি আলু"
+    },
+    {
+     "id": "food_17",
+     "emoji": "🌽",
+     "name": "ভুট্টা"
+    },
+    {
+     "id": "food_18",
+     "emoji": "🍆",
+     "name": "বেগুন"
+    },
+    {
+     "id": "food_19",
+     "emoji": "🥕",
+     "name": "গাজর"
+    },
+    {
+     "id": "food_20",
+     "emoji": "🍵",
+     "name": "চা"
+    }
+   ]
+  },
+  {
+   "id": "transport",
+   "title": "যানবাহন",
+   "stickers": [
+    {
+     "id": "transport_01",
+     "emoji": "⛵",
+     "name": "পালতোলা নৌকা"
+    },
+    {
+     "id": "transport_02",
+     "emoji": "🛺",
+     "name": "সিএনজি"
+    },
+    {
+     "id": "transport_03",
+     "emoji": "🚲",
+     "name": "সাইকেল"
+    },
+    {
+     "id": "transport_04",
+     "emoji": "🚌",
+     "name": "বাস"
+    },
+    {
+     "id": "transport_05",
+     "emoji": "🚆",
+     "name": "ট্রেন"
+    },
+    {
+     "id": "transport_06",
+     "emoji": "🛳️",
+     "name": "লঞ্চ"
+    },
+    {
+     "id": "transport_07",
+     "emoji": "✈️",
+     "name": "বিমান"
+    },
+    {
+     "id": "transport_08",
+     "emoji": "🚁",
+     "name": "হেলিকপ্টার"
+    },
+    {
+     "id": "transport_09",
+     "emoji": "🚚",
+     "name": "ট্রাক"
+    },
+    {
+     "id": "transport_10",
+     "emoji": "🚗",
+     "name": "গাড়ি"
+    },
+    {
+     "id": "transport_11",
+     "emoji": "🏍️",
+     "name": "মোটরসাইকেল"
+    },
+    {
+     "id": "transport_12",
+     "emoji": "⛴️",
+     "name": "ফেরি"
+    },
+    {
+     "id": "transport_13",
+     "emoji": "🚤",
+     "name": "স্পিডবোট"
+    },
+    {
+     "id": "transport_14",
+     "emoji": "🚑",
+     "name": "অ্যাম্বুলেন্স"
+    },
+    {
+     "id": "transport_15",
+     "emoji": "🚒",
+     "name": "দমকল"
+    },
+    {
+     "id": "transport_16",
+     "emoji": "🚀",
+     "name": "রকেট"
+    },
+    {
+     "id": "transport_17",
+     "emoji": "🚜",
+     "name": "ট্রাক্টর"
+    },
+    {
+     "id": "transport_18",
+     "emoji": "🛵",
+     "name": "স্কুটার"
+    },
+    {
+     "id": "transport_19",
+     "emoji": "🚐",
+     "name": "ভ্যান"
+    },
+    {
+     "id": "transport_20",
+     "emoji": "🚂",
+     "name": "রেলইঞ্জিন"
+    }
+   ]
+  },
+  {
+   "id": "festival",
+   "title": "উৎসব আর খেলা",
+   "stickers": [
+    {
+     "id": "festival_01",
+     "emoji": "🪁",
+     "name": "ঘুড়ি"
+    },
+    {
+     "id": "festival_02",
+     "emoji": "🥁",
+     "name": "ঢোল"
+    },
+    {
+     "id": "festival_03",
+     "emoji": "🪈",
+     "name": "বাঁশি"
+    },
+    {
+     "id": "festival_04",
+     "emoji": "🇧🇩",
+     "name": "পতাকা"
+    },
+    {
+     "id": "festival_05",
+     "emoji": "🏏",
+     "name": "ক্রিকেট"
+    },
+    {
+     "id": "festival_06",
+     "emoji": "⚽",
+     "name": "ফুটবল"
+    },
+    {
+     "id": "festival_07",
+     "emoji": "🪀",
+     "name": "ইয়ো-ইয়ো"
+    },
+    {
+     "id": "festival_08",
+     "emoji": "🎈",
+     "name": "বেলুন"
+    },
+    {
+     "id": "festival_09",
+     "emoji": "🎡",
+     "name": "নাগরদোলা"
+    },
+    {
+     "id": "festival_10",
+     "emoji": "🪔",
+     "name": "প্রদীপ"
+    },
+    {
+     "id": "festival_11",
+     "emoji": "🪷",
+     "name": "শাপলা"
+    },
+    {
+     "id": "festival_12",
+     "emoji": "🌹",
+     "name": "গোলাপ"
+    },
+    {
+     "id": "festival_13",
+     "emoji": "🎇",
+     "name": "তারাবাতি"
+    },
+    {
+     "id": "festival_14",
+     "emoji": "🎁",
+     "name": "উপহার"
+    },
+    {
+     "id": "festival_15",
+     "emoji": "🎂",
+     "name": "কেক"
+    },
+    {
+     "id": "festival_16",
+     "emoji": "🎭",
+     "name": "মুখোশ"
+    },
+    {
+     "id": "festival_17",
+     "emoji": "📚",
+     "name": "বই"
+    },
+    {
+     "id": "festival_18",
+     "emoji": "🎨",
+     "name": "রংতুলি"
+    },
+    {
+     "id": "festival_19",
+     "emoji": "♟️",
+     "name": "দাবা"
+    },
+    {
+     "id": "festival_20",
+     "emoji": "🌻",
+     "name": "সূর্যমুখী"
+    }
+   ]
+  }
+ ]
+}

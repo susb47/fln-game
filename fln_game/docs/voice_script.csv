@@ -1,0 +1,771 @@
+﻿file,speaker,text,kind,used_in
+boy/0001.mp3,boy,০,number,question
+boy/0002.mp3,boy,১,number,question wrong_again wrong_first
+boy/0003.mp3,boy,১টি,number,level_pass question
+boy/0004.mp3,boy,২,number,question wrong_again wrong_first
+boy/0005.mp3,boy,২টি,number,level_pass question
+boy/0006.mp3,boy,৩,number,achievement question wrong_again wrong_first
+boy/0007.mp3,boy,৩টি,number,level_pass question
+boy/0008.mp3,boy,৪,number,question wrong_again wrong_first
+boy/0009.mp3,boy,৪টি,number,question
+boy/0010.mp3,boy,৫,number,question wrong_again wrong_first
+boy/0011.mp3,boy,৫টি,number,question
+boy/0012.mp3,boy,৬,number,question wrong_again wrong_first
+boy/0013.mp3,boy,৬টি,number,question
+boy/0014.mp3,boy,৭,number,question wrong_again wrong_first
+boy/0015.mp3,boy,৭টি,number,question
+boy/0016.mp3,boy,৮,number,question wrong_again wrong_first
+boy/0017.mp3,boy,৮টি,number,question
+boy/0018.mp3,boy,৯,number,question wrong_again wrong_first
+boy/0019.mp3,boy,৯টি,number,question
+boy/0020.mp3,boy,১০,number,question wrong_again wrong_first
+boy/0021.mp3,boy,১০টি,number,question
+boy/0022.mp3,boy,১১,number,question wrong_again wrong_first
+boy/0023.mp3,boy,১২,number,question wrong_again wrong_first
+boy/0024.mp3,boy,১৩,number,question wrong_again wrong_first
+boy/0025.mp3,boy,১৪,number,question wrong_again wrong_first
+boy/0026.mp3,boy,১৫,number,question wrong_again wrong_first
+boy/0027.mp3,boy,১৬,number,question wrong_again wrong_first
+boy/0028.mp3,boy,১৭,number,question wrong_again wrong_first
+boy/0029.mp3,boy,১৮,number,question wrong_again wrong_first
+boy/0030.mp3,boy,১৯,number,question wrong_again wrong_first
+boy/0031.mp3,boy,২০,number,question wrong_again wrong_first
+boy/0032.mp3,boy,২১,number,question wrong_again wrong_first
+boy/0033.mp3,boy,২২,number,question wrong_again wrong_first
+boy/0034.mp3,boy,২৩,number,question wrong_again wrong_first
+boy/0035.mp3,boy,২৪,number,question wrong_again wrong_first
+boy/0036.mp3,boy,২৫,number,question wrong_again wrong_first
+boy/0037.mp3,boy,২৬,number,question wrong_again wrong_first
+boy/0038.mp3,boy,২৭,number,question wrong_again wrong_first
+boy/0039.mp3,boy,২৮,number,question wrong_again wrong_first
+boy/0040.mp3,boy,২৯,number,question wrong_again wrong_first
+boy/0041.mp3,boy,৩০,number,question wrong_again wrong_first
+boy/0042.mp3,boy,৩১,number,question wrong_again wrong_first
+boy/0043.mp3,boy,৩২,number,question wrong_again wrong_first
+boy/0044.mp3,boy,৩৩,number,question wrong_again wrong_first
+boy/0045.mp3,boy,৩৪,number,question wrong_again wrong_first
+boy/0046.mp3,boy,৩৫,number,question wrong_again wrong_first
+boy/0047.mp3,boy,৩৬,number,question wrong_again wrong_first
+boy/0048.mp3,boy,৩৭,number,question wrong_again wrong_first
+boy/0049.mp3,boy,৩৮,number,question wrong_again wrong_first
+boy/0050.mp3,boy,৩৯,number,question wrong_again wrong_first
+boy/0051.mp3,boy,৪০,number,question wrong_again wrong_first
+boy/0052.mp3,boy,৪১,number,question wrong_again wrong_first
+boy/0053.mp3,boy,৪২,number,question wrong_again wrong_first
+boy/0054.mp3,boy,৪৩,number,question wrong_again wrong_first
+boy/0055.mp3,boy,৪৪,number,question wrong_again wrong_first
+boy/0056.mp3,boy,৪৫,number,question wrong_again wrong_first
+boy/0057.mp3,boy,৪৬,number,question wrong_again wrong_first
+boy/0058.mp3,boy,৪৭,number,question wrong_again wrong_first
+boy/0059.mp3,boy,৪৮,number,question wrong_again wrong_first
+boy/0060.mp3,boy,৪৯,number,question wrong_again wrong_first
+boy/0061.mp3,boy,৫০,number,question wrong_again wrong_first
+boy/0062.mp3,boy,৫১,number,question wrong_again wrong_first
+boy/0063.mp3,boy,৫২,number,question wrong_again wrong_first
+boy/0064.mp3,boy,৫৩,number,question wrong_again wrong_first
+boy/0065.mp3,boy,৫৪,number,question wrong_again wrong_first
+boy/0066.mp3,boy,৫৫,number,question wrong_again wrong_first
+boy/0067.mp3,boy,৫৬,number,question wrong_again wrong_first
+boy/0068.mp3,boy,৫৭,number,question wrong_again wrong_first
+boy/0069.mp3,boy,৫৮,number,question wrong_again wrong_first
+boy/0070.mp3,boy,৫৯,number,question wrong_again wrong_first
+boy/0071.mp3,boy,৬০,number,question wrong_again wrong_first
+boy/0072.mp3,boy,৬১,number,question wrong_again wrong_first
+boy/0073.mp3,boy,৬২,number,question wrong_again wrong_first
+boy/0074.mp3,boy,৬৩,number,question wrong_again wrong_first
+boy/0075.mp3,boy,৬৪,number,question wrong_again wrong_first
+boy/0076.mp3,boy,৬৫,number,question wrong_again wrong_first
+boy/0077.mp3,boy,৬৬,number,question wrong_again wrong_first
+boy/0078.mp3,boy,৬৭,number,question wrong_again wrong_first
+boy/0079.mp3,boy,৬৮,number,question wrong_again wrong_first
+boy/0080.mp3,boy,৬৯,number,question wrong_again wrong_first
+boy/0081.mp3,boy,৭০,number,question wrong_again wrong_first
+boy/0082.mp3,boy,৭১,number,question wrong_again wrong_first
+boy/0083.mp3,boy,৭২,number,question wrong_again wrong_first
+boy/0084.mp3,boy,৭৩,number,question wrong_again wrong_first
+boy/0085.mp3,boy,৭৪,number,question wrong_again wrong_first
+boy/0086.mp3,boy,৭৫,number,question wrong_again wrong_first
+boy/0087.mp3,boy,৭৬,number,question wrong_again wrong_first
+boy/0088.mp3,boy,৭৭,number,question wrong_again wrong_first
+boy/0089.mp3,boy,৭৮,number,question wrong_again wrong_first
+boy/0090.mp3,boy,৭৯,number,question wrong_again wrong_first
+boy/0091.mp3,boy,৮০,number,question wrong_again wrong_first
+boy/0092.mp3,boy,৮১,number,question wrong_again wrong_first
+boy/0093.mp3,boy,৮২,number,question wrong_again wrong_first
+boy/0094.mp3,boy,৮৩,number,question wrong_again wrong_first
+boy/0095.mp3,boy,৮৪,number,question wrong_again wrong_first
+boy/0096.mp3,boy,৮৫,number,question wrong_again wrong_first
+boy/0097.mp3,boy,৮৬,number,question wrong_again wrong_first
+boy/0098.mp3,boy,৮৭,number,question wrong_again wrong_first
+boy/0099.mp3,boy,৮৮,number,question wrong_again wrong_first
+boy/0100.mp3,boy,৮৯,number,question wrong_again wrong_first
+boy/0101.mp3,boy,৯০,number,question wrong_again wrong_first
+boy/0102.mp3,boy,৯১,number,question wrong_again wrong_first
+boy/0103.mp3,boy,৯২,number,question wrong_again wrong_first
+boy/0104.mp3,boy,৯৩,number,question wrong_again wrong_first
+boy/0105.mp3,boy,৯৪,number,question wrong_again wrong_first
+boy/0106.mp3,boy,৯৫,number,question wrong_again wrong_first
+boy/0107.mp3,boy,৯৬,number,question wrong_again wrong_first
+boy/0108.mp3,boy,৯৭,number,question wrong_again wrong_first
+boy/0109.mp3,boy,৯৮,number,question wrong_again wrong_first
+boy/0110.mp3,boy,৯৯,number,question wrong_again wrong_first
+boy/0111.mp3,boy,১০০,number,question wrong_again wrong_first
+boy/0112.mp3,boy,১০১,number,question
+boy/0113.mp3,boy,১০২,number,question
+boy/0114.mp3,boy,১০৩,number,question
+boy/0115.mp3,boy,১০৪,number,question
+boy/0116.mp3,boy,১০৫,number,question
+boy/0117.mp3,boy,১০৬,number,question
+boy/0118.mp3,boy,১০৭,number,question
+boy/0119.mp3,boy,১০৮,number,question
+boy/0120.mp3,boy,১০৯,number,question
+boy/0121.mp3,boy,১১০,number,question
+boy/0122.mp3,boy,১১১,number,question
+boy/0123.mp3,boy,১১২,number,question
+boy/0124.mp3,boy,১১৩,number,question
+boy/0125.mp3,boy,১১৪,number,question
+boy/0126.mp3,boy,১১৫,number,question
+boy/0127.mp3,boy,১১৬,number,question
+boy/0128.mp3,boy,১১৭,number,question
+boy/0129.mp3,boy,১১৮,number,question
+boy/0130.mp3,boy,১১৯,number,question
+boy/0131.mp3,boy,১২০,number,question
+boy/0132.mp3,boy,১২১,number,question
+boy/0133.mp3,boy,১২২,number,question
+boy/0134.mp3,boy,১২৩,number,question
+boy/0135.mp3,boy,১২৪,number,question
+boy/0136.mp3,boy,১২৫,number,question
+boy/0137.mp3,boy,১২৬,number,question
+boy/0138.mp3,boy,১২৭,number,question
+boy/0139.mp3,boy,১২৮,number,question
+boy/0140.mp3,boy,১২৯,number,question
+boy/0141.mp3,boy,১৩০,number,question
+boy/0142.mp3,boy,১৩১,number,question
+boy/0143.mp3,boy,১৩২,number,question
+boy/0144.mp3,boy,১৩৩,number,question
+boy/0145.mp3,boy,১৩৪,number,question
+boy/0146.mp3,boy,১৩৫,number,question
+boy/0147.mp3,boy,১৩৬,number,question
+boy/0148.mp3,boy,১৩৭,number,question
+boy/0149.mp3,boy,১৩৮,number,question
+boy/0150.mp3,boy,১৩৯,number,question
+boy/0151.mp3,boy,১৪০,number,question
+boy/0152.mp3,boy,১৪১,number,spare
+boy/0153.mp3,boy,১৪২,number,spare
+boy/0154.mp3,boy,১৪৩,number,spare
+boy/0155.mp3,boy,১৪৪,number,spare
+boy/0156.mp3,boy,১৪৫,number,spare
+boy/0157.mp3,boy,১৪৬,number,spare
+boy/0158.mp3,boy,১৪৭,number,spare
+boy/0159.mp3,boy,১৪৮,number,spare
+boy/0160.mp3,boy,১৪৯,number,spare
+boy/0161.mp3,boy,১৫০,number,question
+boy/0162.mp3,boy,১৫১,number,spare
+boy/0163.mp3,boy,১৫২,number,spare
+boy/0164.mp3,boy,১৫৩,number,spare
+boy/0165.mp3,boy,১৫৪,number,spare
+boy/0166.mp3,boy,১৫৫,number,spare
+boy/0167.mp3,boy,১৫৬,number,spare
+boy/0168.mp3,boy,১৫৭,number,spare
+boy/0169.mp3,boy,১৫৮,number,spare
+boy/0170.mp3,boy,১৫৯,number,spare
+boy/0171.mp3,boy,১৬০,number,spare
+boy/0172.mp3,boy,১৬১,number,spare
+boy/0173.mp3,boy,১৬২,number,spare
+boy/0174.mp3,boy,১৬৩,number,spare
+boy/0175.mp3,boy,১৬৪,number,spare
+boy/0176.mp3,boy,১৬৫,number,spare
+boy/0177.mp3,boy,১৬৬,number,spare
+boy/0178.mp3,boy,১৬৭,number,spare
+boy/0179.mp3,boy,১৬৮,number,spare
+boy/0180.mp3,boy,১৬৯,number,spare
+boy/0181.mp3,boy,১৭০,number,spare
+boy/0182.mp3,boy,১৭১,number,spare
+boy/0183.mp3,boy,১৭২,number,spare
+boy/0184.mp3,boy,১৭৩,number,spare
+boy/0185.mp3,boy,১৭৪,number,spare
+boy/0186.mp3,boy,১৭৫,number,spare
+boy/0187.mp3,boy,১৭৬,number,spare
+boy/0188.mp3,boy,১৭৭,number,spare
+boy/0189.mp3,boy,১৭৮,number,spare
+boy/0190.mp3,boy,১৭৯,number,spare
+boy/0191.mp3,boy,১৮০,number,spare
+boy/0192.mp3,boy,১৮১,number,spare
+boy/0193.mp3,boy,১৮২,number,spare
+boy/0194.mp3,boy,১৮৩,number,spare
+boy/0195.mp3,boy,১৮৪,number,spare
+boy/0196.mp3,boy,১৮৫,number,spare
+boy/0197.mp3,boy,১৮৬,number,spare
+boy/0198.mp3,boy,১৮৭,number,spare
+boy/0199.mp3,boy,১৮৮,number,spare
+boy/0200.mp3,boy,১৮৯,number,spare
+boy/0201.mp3,boy,১৯০,number,spare
+boy/0202.mp3,boy,১৯১,number,spare
+boy/0203.mp3,boy,১৯২,number,spare
+boy/0204.mp3,boy,১৯৩,number,spare
+boy/0205.mp3,boy,১৯৪,number,spare
+boy/0206.mp3,boy,১৯৫,number,spare
+boy/0207.mp3,boy,১৯৬,number,spare
+boy/0208.mp3,boy,১৯৭,number,spare
+boy/0209.mp3,boy,১৯৮,number,spare
+boy/0210.mp3,boy,১৯৯,number,spare
+boy/0211.mp3,boy,২০০,number,question
+boy/0212.mp3,boy,২১০,number,spare
+boy/0213.mp3,boy,২২০,number,spare
+boy/0214.mp3,boy,২৩০,number,spare
+boy/0215.mp3,boy,২৪০,number,spare
+boy/0216.mp3,boy,২৫০,number,question
+boy/0217.mp3,boy,২৬০,number,spare
+boy/0218.mp3,boy,২৭০,number,spare
+boy/0219.mp3,boy,২৮০,number,spare
+boy/0220.mp3,boy,২৯০,number,spare
+boy/0221.mp3,boy,৩০০,number,question
+boy/0222.mp3,boy,৩১০,number,spare
+boy/0223.mp3,boy,৩২০,number,spare
+boy/0224.mp3,boy,৩৩০,number,spare
+boy/0225.mp3,boy,৩৪০,number,spare
+boy/0226.mp3,boy,৩৫০,number,spare
+boy/0227.mp3,boy,৩৬০,number,spare
+boy/0228.mp3,boy,৩৭০,number,spare
+boy/0229.mp3,boy,৩৮০,number,spare
+boy/0230.mp3,boy,৩৯০,number,spare
+boy/0231.mp3,boy,৪০০,number,question
+boy/0232.mp3,boy,৪১০,number,spare
+boy/0233.mp3,boy,৪২০,number,spare
+boy/0234.mp3,boy,৪৩০,number,spare
+boy/0235.mp3,boy,৪৪০,number,spare
+boy/0236.mp3,boy,৪৫০,number,spare
+boy/0237.mp3,boy,৪৬০,number,spare
+boy/0238.mp3,boy,৪৭০,number,spare
+boy/0239.mp3,boy,৪৮০,number,spare
+boy/0240.mp3,boy,৪৯০,number,spare
+boy/0241.mp3,boy,৫০০,number,spare
+boy/0242.mp3,boy,৫১০,number,spare
+boy/0243.mp3,boy,৫২০,number,spare
+boy/0244.mp3,boy,৫৩০,number,spare
+boy/0245.mp3,boy,৫৪০,number,spare
+boy/0246.mp3,boy,৫৫০,number,spare
+boy/0247.mp3,boy,৫৬০,number,spare
+boy/0248.mp3,boy,৫৭০,number,spare
+boy/0249.mp3,boy,৫৮০,number,spare
+boy/0250.mp3,boy,৫৯০,number,spare
+boy/0251.mp3,boy,৬০০,number,spare
+boy/0252.mp3,boy,৬১০,number,spare
+boy/0253.mp3,boy,৬২০,number,spare
+boy/0254.mp3,boy,৬৩০,number,spare
+boy/0255.mp3,boy,৬৪০,number,spare
+boy/0256.mp3,boy,৬৫০,number,spare
+boy/0257.mp3,boy,৬৬০,number,spare
+boy/0258.mp3,boy,৬৭০,number,spare
+boy/0259.mp3,boy,৬৮০,number,spare
+boy/0260.mp3,boy,৬৯০,number,spare
+boy/0261.mp3,boy,৭০০,number,spare
+boy/0262.mp3,boy,৭১০,number,spare
+boy/0263.mp3,boy,৭২০,number,spare
+boy/0264.mp3,boy,৭৩০,number,spare
+boy/0265.mp3,boy,৭৪০,number,spare
+boy/0266.mp3,boy,৭৫০,number,spare
+boy/0267.mp3,boy,৭৬০,number,spare
+boy/0268.mp3,boy,৭৭০,number,spare
+boy/0269.mp3,boy,৭৮০,number,spare
+boy/0270.mp3,boy,৭৯০,number,spare
+boy/0271.mp3,boy,৮০০,number,spare
+boy/0272.mp3,boy,৮১০,number,spare
+boy/0273.mp3,boy,৮২০,number,spare
+boy/0274.mp3,boy,৮৩০,number,spare
+boy/0275.mp3,boy,৮৪০,number,spare
+boy/0276.mp3,boy,৮৫০,number,spare
+boy/0277.mp3,boy,৮৬০,number,spare
+boy/0278.mp3,boy,৮৭০,number,spare
+boy/0279.mp3,boy,৮৮০,number,spare
+boy/0280.mp3,boy,৮৯০,number,spare
+boy/0281.mp3,boy,৯০০,number,spare
+boy/0282.mp3,boy,৯১০,number,spare
+boy/0283.mp3,boy,৯২০,number,spare
+boy/0284.mp3,boy,৯৩০,number,spare
+boy/0285.mp3,boy,৯৪০,number,spare
+boy/0286.mp3,boy,৯৫০,number,spare
+boy/0287.mp3,boy,৯৬০,number,spare
+boy/0288.mp3,boy,৯৭০,number,spare
+boy/0289.mp3,boy,৯৮০,number,spare
+boy/0290.mp3,boy,৯৯০,number,spare
+boy/0291.mp3,boy,১০০০,number,spare
+boy/0292.mp3,boy,আছে?,speech,question
+boy/0293.mp3,boy,আজ কোন দ্বীপে যাবে?,speech,welcome
+boy/0294.mp3,boy,আবার স্বাগতম!,speech,welcome
+boy/0295.mp3,boy,আমি তোমার ট্রেনার।,speech,placement_start
+boy/0296.mp3,boy,আর,speech,question
+boy/0297.mp3,boy,এই তো হয়েছে!,speech,correct_retry
+boy/0298.mp3,boy,একটি একটি করে গুনে দেখো।,speech,wrong_again wrong_first
+boy/0299.mp3,boy,একদম ঠিক!,speech,correct
+boy/0300.mp3,boy,একবার গুনে দেখি!,speech,wrong_first
+boy/0301.mp3,boy,এবার অন্যভাবে চেষ্টা করি।,speech,level_fail
+boy/0302.mp3,boy,ওই দেখো!,speech,level_start
+boy/0303.mp3,boy,কয়টি আছে?,speech,question
+boy/0304.mp3,boy,কয়টি বাকি?,speech,question
+boy/0305.mp3,boy,কাটা নেই এমনগুলো গুনে দেখো।,speech,wrong_again wrong_first
+boy/0306.mp3,boy,কোন অংশটি বারবার ফিরে আসছে খুঁজে দেখো।,speech,wrong_again wrong_first
+boy/0307.mp3,boy,কোন দলে,speech,question
+boy/0308.mp3,boy,কোন দলে কম আছে?,speech,question
+boy/0309.mp3,boy,কোন দলে বেশি আছে?,speech,question
+boy/0310.mp3,boy,কোনটি ছোট?,speech,question
+boy/0311.mp3,boy,কোনটি বড়?,speech,question
+boy/0312.mp3,boy,কোনটিতে সংখ্যা কম?,speech,wrong_again wrong_first
+boy/0313.mp3,boy,কোনটিতে সংখ্যা বেশি?,speech,wrong_again wrong_first
+boy/0314.mp3,boy,খুব ভালো!,speech,correct correct_retry
+boy/0315.mp3,boy,গুনে সামনে যাও।,speech,wrong_again wrong_first
+boy/0316.mp3,boy,ঘর পিছনে গুনে যাও।,speech,wrong_again wrong_first
+boy/0317.mp3,boy,চলে গেল।,speech,question
+boy/0318.mp3,boy,চলো আবার খেলি।,speech,level_fail
+boy/0319.mp3,boy,চলো আবার দেখি।,speech,wrong_first
+boy/0320.mp3,boy,চলো খেলি।,speech,welcome
+boy/0321.mp3,boy,চলো দেখি তুমি কী কী পারো!,speech,placement_start
+boy/0322.mp3,boy,চলো শুরু করি।,speech,level_start
+boy/0323.mp3,boy,চলো সমাধান করি।,speech,level_start
+boy/0324.mp3,boy,"চলো, একসঙ্গে দেখি।",speech,wrong_again
+boy/0325.mp3,boy,"চলো, দেখি কী হয়!",speech,level_start
+boy/0326.mp3,boy,চেষ্টা করে পেরেছ!,speech,correct_retry
+boy/0327.mp3,boy,ঠিক বলেছ!,speech,correct
+boy/0328.mp3,boy,তারপর কত?,speech,question
+boy/0329.mp3,boy,তারা পেলে!,speech,level_pass
+boy/0330.mp3,boy,তারা!,speech,level_pass
+boy/0331.mp3,boy,তিনটি তারা!,speech,level_perfect
+boy/0332.mp3,boy,তুমি পারো!,speech,correct
+boy/0333.mp3,boy,তুমি পেরেছ!,speech,level_pass
+boy/0334.mp3,boy,থেকে,speech,wrong_again wrong_first
+boy/0335.mp3,boy,থেকে আরও,speech,wrong_again wrong_first
+boy/0336.mp3,boy,থেকে গুনতে থাকো।,speech,wrong_again wrong_first
+boy/0337.mp3,boy,দারুণ খেললে!,speech,level_pass
+boy/0338.mp3,boy,দারুণ!,speech,correct
+boy/0339.mp3,boy,দিন!,speech,achievement
+boy/0340.mp3,boy,দুই দল গুনে দেখো।,speech,wrong_again wrong_first
+boy/0341.mp3,boy,দুই দল মিলিয়ে সব গুনে দেখো।,speech,wrong_again wrong_first
+boy/0342.mp3,boy,নতুন খেলা!,speech,level_start
+boy/0343.mp3,boy,নতুন পুরস্কার: একদম ঠিক!,speech,achievement
+boy/0344.mp3,boy,নতুন পুরস্কার: একশো ঠিক উত্তর!,speech,achievement
+boy/0345.mp3,boy,নতুন পুরস্কার: এগিয়ে চলো!,speech,achievement
+boy/0346.mp3,boy,নতুন পুরস্কার: গণনার রাজা!,speech,achievement
+boy/0347.mp3,boy,নতুন পুরস্কার: টানা,speech,achievement
+boy/0348.mp3,boy,নতুন পুরস্কার: তারা কুড়ানো!,speech,achievement
+boy/0349.mp3,boy,নতুন পুরস্কার: তারার ঝুড়ি!,speech,achievement
+boy/0350.mp3,boy,নতুন পুরস্কার: তুলনার ওস্তাদ!,speech,achievement
+boy/0351.mp3,boy,নতুন পুরস্কার: দশে দশ!,speech,achievement
+boy/0352.mp3,boy,নতুন পুরস্কার: ধাঁধার গোয়েন্দা!,speech,achievement
+boy/0353.mp3,boy,নতুন পুরস্কার: নিশানা পাকা!,speech,achievement
+boy/0354.mp3,boy,নতুন পুরস্কার: পুরো সপ্তাহ!,speech,achievement
+boy/0355.mp3,boy,নতুন পুরস্কার: প্রথম পা!,speech,achievement
+boy/0356.mp3,boy,নতুন পুরস্কার: যোগের জাদুকর!,speech,achievement
+boy/0357.mp3,boy,পরেরটা কী হবে?,speech,question
+boy/0358.mp3,boy,প্রতিটি দল আঙুল দিয়ে গুনে দেখো।,speech,wrong_again wrong_first
+boy/0359.mp3,boy,প্রতিবার কত করে কমছে দেখো।,speech,wrong_again wrong_first
+boy/0360.mp3,boy,প্রতিবার কত করে বাড়ছে দেখো।,speech,wrong_again wrong_first
+boy/0361.mp3,boy,"বাহ্‌, চমৎকার!",speech,correct
+boy/0362.mp3,boy,বিয়োগ,speech,question
+boy/0363.mp3,boy,ভুল থেকেও শেখা যায়!,speech,level_fail wrong_again
+boy/0364.mp3,boy,মোট কয়টি?,speech,question
+boy/0365.mp3,boy,যেটি আগে আসে সেটি ছোট।,speech,wrong_again wrong_first
+boy/0366.mp3,boy,যোগ,speech,question
+boy/0367.mp3,boy,শাবাশ!,speech,correct correct_retry
+boy/0368.mp3,boy,সব প্রথমবারেই ঠিক!,speech,level_perfect
+boy/0369.mp3,boy,সমস্যা নেই।,speech,level_fail wrong_again
+boy/0370.mp3,boy,সমান কত?,speech,question
+boy/0371.mp3,boy,"হাল ছাড়োনি, দারুণ!",speech,correct_retry
+boy/0372.mp3,boy,হ্যালো!,speech,placement_start welcome
+girl/0001.mp3,girl,০,number,question
+girl/0002.mp3,girl,১,number,question wrong_again wrong_first
+girl/0003.mp3,girl,১টি,number,level_pass question
+girl/0004.mp3,girl,২,number,question wrong_again wrong_first
+girl/0005.mp3,girl,২টি,number,level_pass question
+girl/0006.mp3,girl,৩,number,achievement question wrong_again wrong_first
+girl/0007.mp3,girl,৩টি,number,level_pass question
+girl/0008.mp3,girl,৪,number,question wrong_again wrong_first
+girl/0009.mp3,girl,৪টি,number,question
+girl/0010.mp3,girl,৫,number,question wrong_again wrong_first
+girl/0011.mp3,girl,৫টি,number,question
+girl/0012.mp3,girl,৬,number,question wrong_again wrong_first
+girl/0013.mp3,girl,৬টি,number,question
+girl/0014.mp3,girl,৭,number,question wrong_again wrong_first
+girl/0015.mp3,girl,৭টি,number,question
+girl/0016.mp3,girl,৮,number,question wrong_again wrong_first
+girl/0017.mp3,girl,৮টি,number,question
+girl/0018.mp3,girl,৯,number,question wrong_again wrong_first
+girl/0019.mp3,girl,৯টি,number,question
+girl/0020.mp3,girl,১০,number,question wrong_again wrong_first
+girl/0021.mp3,girl,১০টি,number,question
+girl/0022.mp3,girl,১১,number,question wrong_again wrong_first
+girl/0023.mp3,girl,১২,number,question wrong_again wrong_first
+girl/0024.mp3,girl,১৩,number,question wrong_again wrong_first
+girl/0025.mp3,girl,১৪,number,question wrong_again wrong_first
+girl/0026.mp3,girl,১৫,number,question wrong_again wrong_first
+girl/0027.mp3,girl,১৬,number,question wrong_again wrong_first
+girl/0028.mp3,girl,১৭,number,question wrong_again wrong_first
+girl/0029.mp3,girl,১৮,number,question wrong_again wrong_first
+girl/0030.mp3,girl,১৯,number,question wrong_again wrong_first
+girl/0031.mp3,girl,২০,number,question wrong_again wrong_first
+girl/0032.mp3,girl,২১,number,question wrong_again wrong_first
+girl/0033.mp3,girl,২২,number,question wrong_again wrong_first
+girl/0034.mp3,girl,২৩,number,question wrong_again wrong_first
+girl/0035.mp3,girl,২৪,number,question wrong_again wrong_first
+girl/0036.mp3,girl,২৫,number,question wrong_again wrong_first
+girl/0037.mp3,girl,২৬,number,question wrong_again wrong_first
+girl/0038.mp3,girl,২৭,number,question wrong_again wrong_first
+girl/0039.mp3,girl,২৮,number,question wrong_again wrong_first
+girl/0040.mp3,girl,২৯,number,question wrong_again wrong_first
+girl/0041.mp3,girl,৩০,number,question wrong_again wrong_first
+girl/0042.mp3,girl,৩১,number,question wrong_again wrong_first
+girl/0043.mp3,girl,৩২,number,question wrong_again wrong_first
+girl/0044.mp3,girl,৩৩,number,question wrong_again wrong_first
+girl/0045.mp3,girl,৩৪,number,question wrong_again wrong_first
+girl/0046.mp3,girl,৩৫,number,question wrong_again wrong_first
+girl/0047.mp3,girl,৩৬,number,question wrong_again wrong_first
+girl/0048.mp3,girl,৩৭,number,question wrong_again wrong_first
+girl/0049.mp3,girl,৩৮,number,question wrong_again wrong_first
+girl/0050.mp3,girl,৩৯,number,question wrong_again wrong_first
+girl/0051.mp3,girl,৪০,number,question wrong_again wrong_first
+girl/0052.mp3,girl,৪১,number,question wrong_again wrong_first
+girl/0053.mp3,girl,৪২,number,question wrong_again wrong_first
+girl/0054.mp3,girl,৪৩,number,question wrong_again wrong_first
+girl/0055.mp3,girl,৪৪,number,question wrong_again wrong_first
+girl/0056.mp3,girl,৪৫,number,question wrong_again wrong_first
+girl/0057.mp3,girl,৪৬,number,question wrong_again wrong_first
+girl/0058.mp3,girl,৪৭,number,question wrong_again wrong_first
+girl/0059.mp3,girl,৪৮,number,question wrong_again wrong_first
+girl/0060.mp3,girl,৪৯,number,question wrong_again wrong_first
+girl/0061.mp3,girl,৫০,number,question wrong_again wrong_first
+girl/0062.mp3,girl,৫১,number,question wrong_again wrong_first
+girl/0063.mp3,girl,৫২,number,question wrong_again wrong_first
+girl/0064.mp3,girl,৫৩,number,question wrong_again wrong_first
+girl/0065.mp3,girl,৫৪,number,question wrong_again wrong_first
+girl/0066.mp3,girl,৫৫,number,question wrong_again wrong_first
+girl/0067.mp3,girl,৫৬,number,question wrong_again wrong_first
+girl/0068.mp3,girl,৫৭,number,question wrong_again wrong_first
+girl/0069.mp3,girl,৫৮,number,question wrong_again wrong_first
+girl/0070.mp3,girl,৫৯,number,question wrong_again wrong_first
+girl/0071.mp3,girl,৬০,number,question wrong_again wrong_first
+girl/0072.mp3,girl,৬১,number,question wrong_again wrong_first
+girl/0073.mp3,girl,৬২,number,question wrong_again wrong_first
+girl/0074.mp3,girl,৬৩,number,question wrong_again wrong_first
+girl/0075.mp3,girl,৬৪,number,question wrong_again wrong_first
+girl/0076.mp3,girl,৬৫,number,question wrong_again wrong_first
+girl/0077.mp3,girl,৬৬,number,question wrong_again wrong_first
+girl/0078.mp3,girl,৬৭,number,question wrong_again wrong_first
+girl/0079.mp3,girl,৬৮,number,question wrong_again wrong_first
+girl/0080.mp3,girl,৬৯,number,question wrong_again wrong_first
+girl/0081.mp3,girl,৭০,number,question wrong_again wrong_first
+girl/0082.mp3,girl,৭১,number,question wrong_again wrong_first
+girl/0083.mp3,girl,৭২,number,question wrong_again wrong_first
+girl/0084.mp3,girl,৭৩,number,question wrong_again wrong_first
+girl/0085.mp3,girl,৭৪,number,question wrong_again wrong_first
+girl/0086.mp3,girl,৭৫,number,question wrong_again wrong_first
+girl/0087.mp3,girl,৭৬,number,question wrong_again wrong_first
+girl/0088.mp3,girl,৭৭,number,question wrong_again wrong_first
+girl/0089.mp3,girl,৭৮,number,question wrong_again wrong_first
+girl/0090.mp3,girl,৭৯,number,question wrong_again wrong_first
+girl/0091.mp3,girl,৮০,number,question wrong_again wrong_first
+girl/0092.mp3,girl,৮১,number,question wrong_again wrong_first
+girl/0093.mp3,girl,৮২,number,question wrong_again wrong_first
+girl/0094.mp3,girl,৮৩,number,question wrong_again wrong_first
+girl/0095.mp3,girl,৮৪,number,question wrong_again wrong_first
+girl/0096.mp3,girl,৮৫,number,question wrong_again wrong_first
+girl/0097.mp3,girl,৮৬,number,question wrong_again wrong_first
+girl/0098.mp3,girl,৮৭,number,question wrong_again wrong_first
+girl/0099.mp3,girl,৮৮,number,question wrong_again wrong_first
+girl/0100.mp3,girl,৮৯,number,question wrong_again wrong_first
+girl/0101.mp3,girl,৯০,number,question wrong_again wrong_first
+girl/0102.mp3,girl,৯১,number,question wrong_again wrong_first
+girl/0103.mp3,girl,৯২,number,question wrong_again wrong_first
+girl/0104.mp3,girl,৯৩,number,question wrong_again wrong_first
+girl/0105.mp3,girl,৯৪,number,question wrong_again wrong_first
+girl/0106.mp3,girl,৯৫,number,question wrong_again wrong_first
+girl/0107.mp3,girl,৯৬,number,question wrong_again wrong_first
+girl/0108.mp3,girl,৯৭,number,question wrong_again wrong_first
+girl/0109.mp3,girl,৯৮,number,question wrong_again wrong_first
+girl/0110.mp3,girl,৯৯,number,question wrong_again wrong_first
+girl/0111.mp3,girl,১০০,number,question wrong_again wrong_first
+girl/0112.mp3,girl,১০১,number,question
+girl/0113.mp3,girl,১০২,number,question
+girl/0114.mp3,girl,১০৩,number,question
+girl/0115.mp3,girl,১০৪,number,question
+girl/0116.mp3,girl,১০৫,number,question
+girl/0117.mp3,girl,১০৬,number,question
+girl/0118.mp3,girl,১০৭,number,question
+girl/0119.mp3,girl,১০৮,number,question
+girl/0120.mp3,girl,১০৯,number,question
+girl/0121.mp3,girl,১১০,number,question
+girl/0122.mp3,girl,১১১,number,question
+girl/0123.mp3,girl,১১২,number,question
+girl/0124.mp3,girl,১১৩,number,question
+girl/0125.mp3,girl,১১৪,number,question
+girl/0126.mp3,girl,১১৫,number,question
+girl/0127.mp3,girl,১১৬,number,question
+girl/0128.mp3,girl,১১৭,number,question
+girl/0129.mp3,girl,১১৮,number,question
+girl/0130.mp3,girl,১১৯,number,question
+girl/0131.mp3,girl,১২০,number,question
+girl/0132.mp3,girl,১২১,number,question
+girl/0133.mp3,girl,১২২,number,question
+girl/0134.mp3,girl,১২৩,number,question
+girl/0135.mp3,girl,১২৪,number,question
+girl/0136.mp3,girl,১২৫,number,question
+girl/0137.mp3,girl,১২৬,number,question
+girl/0138.mp3,girl,১২৭,number,question
+girl/0139.mp3,girl,১২৮,number,question
+girl/0140.mp3,girl,১২৯,number,question
+girl/0141.mp3,girl,১৩০,number,question
+girl/0142.mp3,girl,১৩১,number,question
+girl/0143.mp3,girl,১৩২,number,question
+girl/0144.mp3,girl,১৩৩,number,question
+girl/0145.mp3,girl,১৩৪,number,question
+girl/0146.mp3,girl,১৩৫,number,question
+girl/0147.mp3,girl,১৩৬,number,question
+girl/0148.mp3,girl,১৩৭,number,question
+girl/0149.mp3,girl,১৩৮,number,question
+girl/0150.mp3,girl,১৩৯,number,question
+girl/0151.mp3,girl,১৪০,number,question
+girl/0152.mp3,girl,১৪১,number,spare
+girl/0153.mp3,girl,১৪২,number,spare
+girl/0154.mp3,girl,১৪৩,number,spare
+girl/0155.mp3,girl,১৪৪,number,spare
+girl/0156.mp3,girl,১৪৫,number,spare
+girl/0157.mp3,girl,১৪৬,number,spare
+girl/0158.mp3,girl,১৪৭,number,spare
+girl/0159.mp3,girl,১৪৮,number,spare
+girl/0160.mp3,girl,১৪৯,number,spare
+girl/0161.mp3,girl,১৫০,number,question
+girl/0162.mp3,girl,১৫১,number,spare
+girl/0163.mp3,girl,১৫২,number,spare
+girl/0164.mp3,girl,১৫৩,number,spare
+girl/0165.mp3,girl,১৫৪,number,spare
+girl/0166.mp3,girl,১৫৫,number,spare
+girl/0167.mp3,girl,১৫৬,number,spare
+girl/0168.mp3,girl,১৫৭,number,spare
+girl/0169.mp3,girl,১৫৮,number,spare
+girl/0170.mp3,girl,১৫৯,number,spare
+girl/0171.mp3,girl,১৬০,number,spare
+girl/0172.mp3,girl,১৬১,number,spare
+girl/0173.mp3,girl,১৬২,number,spare
+girl/0174.mp3,girl,১৬৩,number,spare
+girl/0175.mp3,girl,১৬৪,number,spare
+girl/0176.mp3,girl,১৬৫,number,spare
+girl/0177.mp3,girl,১৬৬,number,spare
+girl/0178.mp3,girl,১৬৭,number,spare
+girl/0179.mp3,girl,১৬৮,number,spare
+girl/0180.mp3,girl,১৬৯,number,spare
+girl/0181.mp3,girl,১৭০,number,spare
+girl/0182.mp3,girl,১৭১,number,spare
+girl/0183.mp3,girl,১৭২,number,spare
+girl/0184.mp3,girl,১৭৩,number,spare
+girl/0185.mp3,girl,১৭৪,number,spare
+girl/0186.mp3,girl,১৭৫,number,spare
+girl/0187.mp3,girl,১৭৬,number,spare
+girl/0188.mp3,girl,১৭৭,number,spare
+girl/0189.mp3,girl,১৭৮,number,spare
+girl/0190.mp3,girl,১৭৯,number,spare
+girl/0191.mp3,girl,১৮০,number,spare
+girl/0192.mp3,girl,১৮১,number,spare
+girl/0193.mp3,girl,১৮২,number,spare
+girl/0194.mp3,girl,১৮৩,number,spare
+girl/0195.mp3,girl,১৮৪,number,spare
+girl/0196.mp3,girl,১৮৫,number,spare
+girl/0197.mp3,girl,১৮৬,number,spare
+girl/0198.mp3,girl,১৮৭,number,spare
+girl/0199.mp3,girl,১৮৮,number,spare
+girl/0200.mp3,girl,১৮৯,number,spare
+girl/0201.mp3,girl,১৯০,number,spare
+girl/0202.mp3,girl,১৯১,number,spare
+girl/0203.mp3,girl,১৯২,number,spare
+girl/0204.mp3,girl,১৯৩,number,spare
+girl/0205.mp3,girl,১৯৪,number,spare
+girl/0206.mp3,girl,১৯৫,number,spare
+girl/0207.mp3,girl,১৯৬,number,spare
+girl/0208.mp3,girl,১৯৭,number,spare
+girl/0209.mp3,girl,১৯৮,number,spare
+girl/0210.mp3,girl,১৯৯,number,spare
+girl/0211.mp3,girl,২০০,number,question
+girl/0212.mp3,girl,২১০,number,spare
+girl/0213.mp3,girl,২২০,number,spare
+girl/0214.mp3,girl,২৩০,number,spare
+girl/0215.mp3,girl,২৪০,number,spare
+girl/0216.mp3,girl,২৫০,number,question
+girl/0217.mp3,girl,২৬০,number,spare
+girl/0218.mp3,girl,২৭০,number,spare
+girl/0219.mp3,girl,২৮০,number,spare
+girl/0220.mp3,girl,২৯০,number,spare
+girl/0221.mp3,girl,৩০০,number,question
+girl/0222.mp3,girl,৩১০,number,spare
+girl/0223.mp3,girl,৩২০,number,spare
+girl/0224.mp3,girl,৩৩০,number,spare
+girl/0225.mp3,girl,৩৪০,number,spare
+girl/0226.mp3,girl,৩৫০,number,spare
+girl/0227.mp3,girl,৩৬০,number,spare
+girl/0228.mp3,girl,৩৭০,number,spare
+girl/0229.mp3,girl,৩৮০,number,spare
+girl/0230.mp3,girl,৩৯০,number,spare
+girl/0231.mp3,girl,৪০০,number,question
+girl/0232.mp3,girl,৪১০,number,spare
+girl/0233.mp3,girl,৪২০,number,spare
+girl/0234.mp3,girl,৪৩০,number,spare
+girl/0235.mp3,girl,৪৪০,number,spare
+girl/0236.mp3,girl,৪৫০,number,spare
+girl/0237.mp3,girl,৪৬০,number,spare
+girl/0238.mp3,girl,৪৭০,number,spare
+girl/0239.mp3,girl,৪৮০,number,spare
+girl/0240.mp3,girl,৪৯০,number,spare
+girl/0241.mp3,girl,৫০০,number,spare
+girl/0242.mp3,girl,৫১০,number,spare
+girl/0243.mp3,girl,৫২০,number,spare
+girl/0244.mp3,girl,৫৩০,number,spare
+girl/0245.mp3,girl,৫৪০,number,spare
+girl/0246.mp3,girl,৫৫০,number,spare
+girl/0247.mp3,girl,৫৬০,number,spare
+girl/0248.mp3,girl,৫৭০,number,spare
+girl/0249.mp3,girl,৫৮০,number,spare
+girl/0250.mp3,girl,৫৯০,number,spare
+girl/0251.mp3,girl,৬০০,number,spare
+girl/0252.mp3,girl,৬১০,number,spare
+girl/0253.mp3,girl,৬২০,number,spare
+girl/0254.mp3,girl,৬৩০,number,spare
+girl/0255.mp3,girl,৬৪০,number,spare
+girl/0256.mp3,girl,৬৫০,number,spare
+girl/0257.mp3,girl,৬৬০,number,spare
+girl/0258.mp3,girl,৬৭০,number,spare
+girl/0259.mp3,girl,৬৮০,number,spare
+girl/0260.mp3,girl,৬৯০,number,spare
+girl/0261.mp3,girl,৭০০,number,spare
+girl/0262.mp3,girl,৭১০,number,spare
+girl/0263.mp3,girl,৭২০,number,spare
+girl/0264.mp3,girl,৭৩০,number,spare
+girl/0265.mp3,girl,৭৪০,number,spare
+girl/0266.mp3,girl,৭৫০,number,spare
+girl/0267.mp3,girl,৭৬০,number,spare
+girl/0268.mp3,girl,৭৭০,number,spare
+girl/0269.mp3,girl,৭৮০,number,spare
+girl/0270.mp3,girl,৭৯০,number,spare
+girl/0271.mp3,girl,৮০০,number,spare
+girl/0272.mp3,girl,৮১০,number,spare
+girl/0273.mp3,girl,৮২০,number,spare
+girl/0274.mp3,girl,৮৩০,number,spare
+girl/0275.mp3,girl,৮৪০,number,spare
+girl/0276.mp3,girl,৮৫০,number,spare
+girl/0277.mp3,girl,৮৬০,number,spare
+girl/0278.mp3,girl,৮৭০,number,spare
+girl/0279.mp3,girl,৮৮০,number,spare
+girl/0280.mp3,girl,৮৯০,number,spare
+girl/0281.mp3,girl,৯০০,number,spare
+girl/0282.mp3,girl,৯১০,number,spare
+girl/0283.mp3,girl,৯২০,number,spare
+girl/0284.mp3,girl,৯৩০,number,spare
+girl/0285.mp3,girl,৯৪০,number,spare
+girl/0286.mp3,girl,৯৫০,number,spare
+girl/0287.mp3,girl,৯৬০,number,spare
+girl/0288.mp3,girl,৯৭০,number,spare
+girl/0289.mp3,girl,৯৮০,number,spare
+girl/0290.mp3,girl,৯৯০,number,spare
+girl/0291.mp3,girl,১০০০,number,spare
+girl/0292.mp3,girl,আছে?,speech,question
+girl/0293.mp3,girl,আজ কোন দ্বীপে যাবে?,speech,welcome
+girl/0294.mp3,girl,আবার স্বাগতম!,speech,welcome
+girl/0295.mp3,girl,আমি তোমার ট্রেনার।,speech,placement_start
+girl/0296.mp3,girl,আর,speech,question
+girl/0297.mp3,girl,এই তো হয়েছে!,speech,correct_retry
+girl/0298.mp3,girl,একটি একটি করে গুনে দেখো।,speech,wrong_again wrong_first
+girl/0299.mp3,girl,একদম ঠিক!,speech,correct
+girl/0300.mp3,girl,একবার গুনে দেখি!,speech,wrong_first
+girl/0301.mp3,girl,এবার অন্যভাবে চেষ্টা করি।,speech,level_fail
+girl/0302.mp3,girl,ওই দেখো!,speech,level_start
+girl/0303.mp3,girl,কয়টি আছে?,speech,question
+girl/0304.mp3,girl,কয়টি বাকি?,speech,question
+girl/0305.mp3,girl,কাটা নেই এমনগুলো গুনে দেখো।,speech,wrong_again wrong_first
+girl/0306.mp3,girl,কোন অংশটি বারবার ফিরে আসছে খুঁজে দেখো।,speech,wrong_again wrong_first
+girl/0307.mp3,girl,কোন দলে,speech,question
+girl/0308.mp3,girl,কোন দলে কম আছে?,speech,question
+girl/0309.mp3,girl,কোন দলে বেশি আছে?,speech,question
+girl/0310.mp3,girl,কোনটি ছোট?,speech,question
+girl/0311.mp3,girl,কোনটি বড়?,speech,question
+girl/0312.mp3,girl,কোনটিতে সংখ্যা কম?,speech,wrong_again wrong_first
+girl/0313.mp3,girl,কোনটিতে সংখ্যা বেশি?,speech,wrong_again wrong_first
+girl/0314.mp3,girl,খুব ভালো!,speech,correct correct_retry
+girl/0315.mp3,girl,গুনে সামনে যাও।,speech,wrong_again wrong_first
+girl/0316.mp3,girl,ঘর পিছনে গুনে যাও।,speech,wrong_again wrong_first
+girl/0317.mp3,girl,চলে গেল।,speech,question
+girl/0318.mp3,girl,চলো আবার খেলি।,speech,level_fail
+girl/0319.mp3,girl,চলো আবার দেখি।,speech,wrong_first
+girl/0320.mp3,girl,চলো খেলি।,speech,welcome
+girl/0321.mp3,girl,চলো দেখি তুমি কী কী পারো!,speech,placement_start
+girl/0322.mp3,girl,চলো শুরু করি।,speech,level_start
+girl/0323.mp3,girl,চলো সমাধান করি।,speech,level_start
+girl/0324.mp3,girl,"চলো, একসঙ্গে দেখি।",speech,wrong_again
+girl/0325.mp3,girl,"চলো, দেখি কী হয়!",speech,level_start
+girl/0326.mp3,girl,চেষ্টা করে পেরেছ!,speech,correct_retry
+girl/0327.mp3,girl,ঠিক বলেছ!,speech,correct
+girl/0328.mp3,girl,তারপর কত?,speech,question
+girl/0329.mp3,girl,তারা পেলে!,speech,level_pass
+girl/0330.mp3,girl,তারা!,speech,level_pass
+girl/0331.mp3,girl,তিনটি তারা!,speech,level_perfect
+girl/0332.mp3,girl,তুমি পারো!,speech,correct
+girl/0333.mp3,girl,তুমি পেরেছ!,speech,level_pass
+girl/0334.mp3,girl,থেকে,speech,wrong_again wrong_first
+girl/0335.mp3,girl,থেকে আরও,speech,wrong_again wrong_first
+girl/0336.mp3,girl,থেকে গুনতে থাকো।,speech,wrong_again wrong_first
+girl/0337.mp3,girl,দারুণ খেললে!,speech,level_pass
+girl/0338.mp3,girl,দারুণ!,speech,correct
+girl/0339.mp3,girl,দিন!,speech,achievement
+girl/0340.mp3,girl,দুই দল গুনে দেখো।,speech,wrong_again wrong_first
+girl/0341.mp3,girl,দুই দল মিলিয়ে সব গুনে দেখো।,speech,wrong_again wrong_first
+girl/0342.mp3,girl,নতুন খেলা!,speech,level_start
+girl/0343.mp3,girl,নতুন পুরস্কার: একদম ঠিক!,speech,achievement
+girl/0344.mp3,girl,নতুন পুরস্কার: একশো ঠিক উত্তর!,speech,achievement
+girl/0345.mp3,girl,নতুন পুরস্কার: এগিয়ে চলো!,speech,achievement
+girl/0346.mp3,girl,নতুন পুরস্কার: গণনার রাজা!,speech,achievement
+girl/0347.mp3,girl,নতুন পুরস্কার: টানা,speech,achievement
+girl/0348.mp3,girl,নতুন পুরস্কার: তারা কুড়ানো!,speech,achievement
+girl/0349.mp3,girl,নতুন পুরস্কার: তারার ঝুড়ি!,speech,achievement
+girl/0350.mp3,girl,নতুন পুরস্কার: তুলনার ওস্তাদ!,speech,achievement
+girl/0351.mp3,girl,নতুন পুরস্কার: দশে দশ!,speech,achievement
+girl/0352.mp3,girl,নতুন পুরস্কার: ধাঁধার গোয়েন্দা!,speech,achievement
+girl/0353.mp3,girl,নতুন পুরস্কার: নিশানা পাকা!,speech,achievement
+girl/0354.mp3,girl,নতুন পুরস্কার: পুরো সপ্তাহ!,speech,achievement
+girl/0355.mp3,girl,নতুন পুরস্কার: প্রথম পা!,speech,achievement
+girl/0356.mp3,girl,নতুন পুরস্কার: যোগের জাদুকর!,speech,achievement
+girl/0357.mp3,girl,পরেরটা কী হবে?,speech,question
+girl/0358.mp3,girl,প্রতিটি দল আঙুল দিয়ে গুনে দেখো।,speech,wrong_again wrong_first
+girl/0359.mp3,girl,প্রতিবার কত করে কমছে দেখো।,speech,wrong_again wrong_first
+girl/0360.mp3,girl,প্রতিবার কত করে বাড়ছে দেখো।,speech,wrong_again wrong_first
+girl/0361.mp3,girl,"বাহ্‌, চমৎকার!",speech,correct
+girl/0362.mp3,girl,বিয়োগ,speech,question
+girl/0363.mp3,girl,ভুল থেকেও শেখা যায়!,speech,level_fail wrong_again
+girl/0364.mp3,girl,মোট কয়টি?,speech,question
+girl/0365.mp3,girl,যেটি আগে আসে সেটি ছোট।,speech,wrong_again wrong_first
+girl/0366.mp3,girl,যোগ,speech,question
+girl/0367.mp3,girl,শাবাশ!,speech,correct correct_retry
+girl/0368.mp3,girl,সব প্রথমবারেই ঠিক!,speech,level_perfect
+girl/0369.mp3,girl,সমস্যা নেই।,speech,level_fail wrong_again
+girl/0370.mp3,girl,সমান কত?,speech,question
+girl/0371.mp3,girl,"হাল ছাড়োনি, দারুণ!",speech,correct_retry
+girl/0372.mp3,girl,হ্যালো!,speech,placement_start welcome
+boy/0373.mp3,boy,অভিনন্দন!,speech,certificate
+boy/0374.mp3,boy,"কোন নৌকায় বেশি মাছ, দেখে বলতে হবে।",speech,island_story
+boy/0375.mp3,boy,"চলো, গ্রামের হাটে যাই!",speech,island_story
+boy/0376.mp3,boy,"চলো, নদীর ঘাটে যাই!",speech,island_story
+boy/0377.mp3,boy,"চলো, পাহাড়ের চা বাগানে যাই!",speech,island_story
+boy/0378.mp3,boy,"চলো, সমুদ্র সৈকতে যাই!",speech,island_story
+boy/0379.mp3,boy,তুমি দক্ষতা সনদ পেয়েছ!,speech,certificate
+boy/0380.mp3,boy,দোকানিরা জিনিস গুনতে আমাদের সাহায্য চায়।,speech,island_story
+boy/0381.mp3,boy,নতুন স্টিকার পেলে!,speech,sticker
+boy/0382.mp3,boy,পাতা যোগ করে আর সরিয়ে ঝুড়ি ভরাতে হবে।,speech,island_story
+boy/0383.mp3,boy,পুরো দ্বীপ শেষ!,speech,certificate
+boy/0384.mp3,boy,বালুর ওপর নকশা মিলিয়ে গুপ্তধন খুঁজব।,speech,island_story
+boy/0385.mp3,boy,স্টিকার বইয়ে লাগিয়ে দিলাম।,speech,sticker
+girl/0373.mp3,girl,অভিনন্দন!,speech,certificate
+girl/0374.mp3,girl,"কোন নৌকায় বেশি মাছ, দেখে বলতে হবে।",speech,island_story
+girl/0375.mp3,girl,"চলো, গ্রামের হাটে যাই!",speech,island_story
+girl/0376.mp3,girl,"চলো, নদীর ঘাটে যাই!",speech,island_story
+girl/0377.mp3,girl,"চলো, পাহাড়ের চা বাগানে যাই!",speech,island_story
+girl/0378.mp3,girl,"চলো, সমুদ্র সৈকতে যাই!",speech,island_story
+girl/0379.mp3,girl,তুমি দক্ষতা সনদ পেয়েছ!,speech,certificate
+girl/0380.mp3,girl,দোকানিরা জিনিস গুনতে আমাদের সাহায্য চায়।,speech,island_story
+girl/0381.mp3,girl,নতুন স্টিকার পেলে!,speech,sticker
+girl/0382.mp3,girl,পাতা যোগ করে আর সরিয়ে ঝুড়ি ভরাতে হবে।,speech,island_story
+girl/0383.mp3,girl,পুরো দ্বীপ শেষ!,speech,certificate
+girl/0384.mp3,girl,বালুর ওপর নকশা মিলিয়ে গুপ্তধন খুঁজব।,speech,island_story
+girl/0385.mp3,girl,স্টিকার বইয়ে লাগিয়ে দিলাম।,speech,sticker

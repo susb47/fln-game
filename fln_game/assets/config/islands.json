@@ -1,0 +1,37 @@
+{
+  "_help": "place: where the island's journey happens. story: what the trainer says at the start of the island's first level. skills: listed on the island's certificate (দক্ষতা সনদ). scene: colours of the scrolling journey (sky, hills, ground), whether there is water, and the things the trainer walks past.",
+  "islands": [
+    {
+      "id": "counting", "title": "গণনা", "emoji": "🍎", "color": "#E76F51", "unlock": null,
+      "place": "গ্রামের হাট",
+      "story": "চলো, গ্রামের হাটে যাই! দোকানিরা জিনিস গুনতে আমাদের সাহায্য চায়।",
+      "skills": ["১ থেকে ২০ পর্যন্ত গুনতে পারে", "সংখ্যা দেখে চিনতে পারে", "জিনিস গুনে সংখ্যা মেলাতে পারে"],
+      "scene": { "sky": "#BDE0FE", "hills": "#8FBF7A", "ground": "#C9A26B", "water": false,
+                 "props": ["🌳", "🏡", "🐐", "🧺", "🌴", "🐄", "🏠", "🌾"], "goal": "🧺" }
+    },
+    {
+      "id": "compare", "title": "বেশি না কম", "emoji": "⚖️", "color": "#2A9D8F", "unlock": { "island": "counting", "levels": 2 },
+      "place": "নদীর ঘাট",
+      "story": "চলো, নদীর ঘাটে যাই! কোন নৌকায় বেশি মাছ, দেখে বলতে হবে।",
+      "skills": ["দুটি দলের মধ্যে কোনটি বেশি, কোনটি কম বলতে পারে", "সংখ্যা ছোট থেকে বড় সাজাতে পারে", "সমান কিনা চিনতে পারে"],
+      "scene": { "sky": "#CDEBF5", "hills": "#7FB39A", "ground": "#D8C08E", "water": true,
+                 "props": ["⛵", "🦆", "🌴", "🎣", "🏠", "🌳", "🛶", "🐟"], "goal": "⛵" }
+    },
+    {
+      "id": "addition", "title": "যোগ-বিয়োগ", "emoji": "➕", "color": "#457B9D", "unlock": { "island": "compare", "levels": 2 },
+      "place": "চা বাগান",
+      "story": "চলো, পাহাড়ের চা বাগানে যাই! পাতা যোগ করে আর সরিয়ে ঝুড়ি ভরাতে হবে।",
+      "skills": ["২০-এর মধ্যে যোগ করতে পারে", "২০-এর মধ্যে বিয়োগ করতে পারে", "ছবি দেখে যোগ-বিয়োগের গল্প বুঝতে পারে"],
+      "scene": { "sky": "#D6EAF8", "hills": "#5E9C6A", "ground": "#9CC17A", "water": false,
+                 "props": ["🌿", "🍃", "⛰️", "🌳", "🏡", "🌿", "🐓", "🧺"], "goal": "🍵" }
+    },
+    {
+      "id": "pattern", "title": "পরেরটা কী?", "emoji": "🧩", "color": "#9C6ADE", "unlock": null,
+      "place": "সমুদ্র সৈকত",
+      "story": "চলো, সমুদ্র সৈকতে যাই! বালুর ওপর নকশা মিলিয়ে গুপ্তধন খুঁজব।",
+      "skills": ["নকশা দেখে পরেরটা বলতে পারে", "সংখ্যার ধারা চিনতে পারে", "নিজে নিয়ম খুঁজে বের করতে পারে"],
+      "scene": { "sky": "#FDE2C8", "hills": "#F2C48D", "ground": "#F6DFA8", "water": true,
+                 "props": ["🌴", "🐚", "🦀", "⛱️", "🐚", "🌴", "🪸", "⭐"], "goal": "🎁" }
+    }
+  ]
+}
